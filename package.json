@@ -7,7 +7,8 @@
     "dev": "vite",
     "build": "vite build",
     "lint": "eslint .",
-    "preview": "vite preview"
+    "preview": "npm run build && wrangler dev",
+    "deploy": "npm run build && wrangler deploy"
   },
   "dependencies": {
     "axios": "^1.9.0",
@@ -24,6 +25,7 @@
     "rsuite": "^5.80.3"
   },
   "devDependencies": {
+    "@cloudflare/vite-plugin": "^1.32.2",
     "@eslint/js": "^9.25.0",
     "@tailwindcss/postcss": "^4.1.7",
     "@types/react": "^19.1.2",
@@ -36,6 +38,7 @@
     "globals": "^16.0.0",
     "postcss": "^8.5.3",
     "tailwindcss": "^4.1.7",
-    "vite": "^6.3.5"
+    "vite": "^6.3.5",
+    "wrangler": "^4.82.2"
   }
 }
